@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.js"></script>
+  <link rel="stylesheet" href="../Css/style.css">
+  <title>ShoeStore - Step Into Style</title>
+ 
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Mobile Menu Overlay -->
+<div id="mobileMenuOverlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden">
+
+
+</div>
+<div id="mobileMenu" class="fixed top-0 left-0 w-80 h-full bg-gray-900 z-50 mobile-menu">
+  <div class="p-6">
+    <div class="flex items-center justify-between mb-8">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-indigo-600 rounded flex items-center justify-center">
+          <i data-lucide="zap" class="w-5 h-5 text-white"></i>
+        </div>
+        <span class="text-white font-bold text-xl">ShoeStore</span>
+      </div>
+      <button id="closeMobileMenu" class="text-white">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+    </div>
+    <nav class="space-y-4">
+      <a href="#" class="block text-white hover:text-indigo-400 py-3 px-4 rounded-lg hover:bg-gray-800 transition-colors">Home</a>
+      <a href="Shoes/men.html" class="block text-white hover:text-indigo-400 py-3 px-4 rounded-lg hover:bg-gray-800 transition-colors">Men</a>
+      <a href="#" class="block text-white hover:text-indigo-400 py-3 px-4 rounded-lg hover:bg-gray-800 transition-colors">Women</a>
+      <a href="#" class="block text-white hover:text-indigo-400 py-3 px-4 rounded-lg hover:bg-gray-800 transition-colors">Kids</a>
+      <a href="#" class="block text-white hover:text-indigo-400 py-3 px-4 rounded-lg hover:bg-gray-800 transition-colors">Sale</a>
+    </nav>
+  </div>
+</div>
+<!-- Header -->
+  <div data-include="components/header.html"></div>
+      <!-- Hero Section -->
+  <div data-include="components/hero.html"></div>
+      <!-- Features -->
+  <div data-include="components/features.html"></div>
+      <!-- Products -->
+  <div data-include="components/products.html"></div>
+      <!-- Footer -->
+  <div data-include="components/footer.html"></div>
+
+
+  <!-- Lucide -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.js"></script>
+<!-- Your JS -->
+<script src="../Js/index.js"></script>
+
+
+</body>
